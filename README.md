@@ -8,29 +8,26 @@
 │                     ███████╗██║██║     ███████╗                     │
 │                     ╚══════╝╚═╝╚═╝     ╚══════╝                     │
 │                                                                     │
-│               >_ dev no celular — sem PC, sem desculpa              │
+│            >_ dev no celular — no PC, no excuses / sem desculpa     │
 │                                                                     │
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
-## ~/sobre
+| 🇺🇸 ~/about | 🇧🇷 ~/sobre |
+|---|---|
+| Hi, I'm **Lipe**. My entire development environment fits on an Android phone: **Termux** with tmux, Neovim, fish, ranger and fastfetch, **OpenCode** as my coding agent, and Git, Python and Node.js running locally. | Oi, eu sou o **Lipe**. Meu ambiente de desenvolvimento inteiro cabe num celular Android: **Termux** com tmux, Neovim, fish, ranger e fastfetch, **OpenCode** como agente de código, e Git, Python e Node.js rodando local. |
+| All of it running on modest phones: an Android 8.1 with 2.8 GB of RAM and an Android 11 with 3.56 GB of RAM. If it runs here, it runs anywhere. | Tudo isso rodando em celulares modestos: um Android 8.1 com 2,8 GB de RAM e outro Android 11 com 3,56 GB de RAM. Se roda aqui, roda em qualquer lugar. |
 
-Oi, eu sou o **Lipe**. Meu ambiente de desenvolvimento inteiro cabe num
-celular Android: **Termux** com tmux, Neovim, fish, ranger e fastfetch,
-**OpenCode** como agente de código, e Git, Python e Node.js rodando local.
-
-Tudo isso rodando em celulares modestos: um Android 8.1 com 2,8 GB de
-RAM e outro Android 11 com 3,56 GB de RAM. Se roda aqui, roda em
-qualquer lugar.
-
-## ~/projetos
+## ~/projetos · featured projects
 
 - 🧰 **[PocketDev Kit](https://github.com/Liiipe10BR/pocketdev-kit)** —
-  meu setup empacotado pra qualquer dev sem PC: instalador com menu
-  (Dev + AI / Dev raiz / Vibe code), backup das configs e um Doctor que
-  dá nota pro seu setup. O meu tirou **92/100**.
-- 🌐 **[lipe-projetos](https://lipe-projetos.vercel.app/)** — meu site,
-  uma janela de terminal com brilho de CRT.
+  my phone-only setup, packaged for any dev without a PC: installer
+  with an interactive menu (Dev + AI / Dev raiz / Vibe code), config
+  backups with restore, and a Doctor that grades your setup. Mine
+  scored **92/100**. · *meu setup empacotado pra qualquer dev sem PC.*
+- 🌐 **[lipe-projetos](https://lipe-projetos.vercel.app/)** — my
+  website, a terminal window with a CRT glow. · *meu site, uma
+  janela de terminal com brilho de CRT.*
 
 ## ~/tech-stack
 
@@ -43,14 +40,13 @@ qualquer lugar.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-
 ```text
-editor      Neovim (modular, lazy.nvim) · Zed Editor no PC
+editor      Neovim (modular, lazy.nvim) · Zed Editor on PC / no PC
 shell       fish + tmux
-arquivos    ranger
-agente      OpenCode CLI no Termux · OpenCode Desktop no PC
-linguagens  Python · JavaScript/Node · Shell
-sistema     Android + Termux · Arch Linux no PC
+files       ranger (+ yazi optional / opcional)
+agent       OpenCode CLI on Termux · OpenCode Desktop on PC / no PC
+languages   Python · JavaScript/Node · Shell
+system      Android + Termux · Arch Linux on PC / no PC
 ```
 
 ```text
