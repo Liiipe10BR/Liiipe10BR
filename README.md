@@ -8,7 +8,7 @@
 │                     ███████╗██║██║     ███████╗                     │
 │                     ╚══════╝╚═╝╚═╝     ╚══════╝                     │
 │                                                                     │
-│            >_ dev no celular — no PC, no excuses / sem desculpa     │
+│            >_ dev no celular — com ou sem PC, sem desculpa       │
 │                                                                     │
 └─────────────────────────────────────────────────────────────────────┘
 ```
