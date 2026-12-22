@@ -1,8 +1,16 @@
 ```text
-┌─ lipe@termux: ~ ───────────────────────────────────────────┐
-│  >_ Lipe                                                    │
-│  dev no celular — sem PC, sem desculpa                      │
-└─────────────────────────────────────────────────────────────┘
+┌─ lipe@termux: ~ ────────────────────────────────────────────────────┐
+│                                                                     │
+│                     ██╗     ██╗██████╗ ███████╗                     │
+│                     ██║     ██║██╔══██╗██╔════╝                     │
+│                     ██║     ██║██████╔╝█████╗                       │
+│                     ██║     ██║██╔═══╝ ██╔══╝                       │
+│                     ███████╗██║██║     ███████╗                     │
+│                     ╚══════╝╚═╝╚═╝     ╚══════╝                     │
+│                                                                     │
+│               >_ dev no celular — sem PC, sem desculpa              │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
 ```
 
 ## ~/sobre
@@ -11,7 +19,8 @@ Oi, eu sou o **Lipe**. Meu ambiente de desenvolvimento inteiro cabe num
 celular Android: **Termux** com tmux, Neovim, fish, ranger e fastfetch,
 **OpenCode** como agente de código, e Git, Python e Node.js rodando local.
 
-Tudo isso num Android 8.1 com 2,8 GB de RAM. Se roda aqui, roda em
+Tudo isso rodando em celulares modestos: um Android 8.1 com 2,8 GB de
+RAM e outro Android 11 com 3,56 GB de RAM. Se roda aqui, roda em
 qualquer lugar.
 
 ## ~/projetos
@@ -36,12 +45,12 @@ qualquer lugar.
 
 
 ```text
-editor      Neovim (modular, lazy.nvim)
+editor      Neovim (modular, lazy.nvim) · Zed Editor no PC
 shell       fish + tmux
 arquivos    ranger
-agente      OpenCode
+agente      OpenCode CLI no Termux · OpenCode Desktop no PC
 linguagens  Python · JavaScript/Node · Shell
-sistema     Android + Termux · Linux no PC
+sistema     Android + Termux · Arch Linux no PC
 ```
 
 ```text
