@@ -13,6 +13,8 @@
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
+💚 Apoie meus projetos: [GitHub Sponsors](https://github.com/sponsors/Liiipe10BR) · [Ko-fi](https://ko-fi.com/liiipe10br)
+
 | 🇺🇸 ~/about | 🇧🇷 ~/sobre |
 |---|---|
 | Hi, I'm **Lipe**. My entire development environment fits on an Android phone: **Termux** with tmux, Neovim, fish, ranger and fastfetch, **OpenCode** as my coding agent, and Git, Python and Node.js running locally. | Oi, eu sou o **Lipe**. Meu ambiente de desenvolvimento inteiro cabe num celular Android: **Termux** com tmux, Neovim, fish, ranger e fastfetch, **OpenCode** como agente de código, e Git, Python e Node.js rodando local. |
